@@ -7,5 +7,6 @@ policy clauses.
 > This project gives estimates, not claim decisions.
 
 ## Status
+
 🚧 Week 1: setup and data collection.
-Se
+Collected the Data of various insurance files
